@@ -1,0 +1,12 @@
+Gender,Age at Enrollment,Scholarship Holder,Debtor,Tuition Fees Up To Date,Admission Grade,1st Semester Grade,2nd Semester Grade,1st Semester Approved Units,2nd Semester Approved Units,Prediction,timestamp
+Female,16,No,No,Yes,170,0,0,0,8,"'
+Prediction : Enrolled
+
+Confidence : 50.00%
+
+Model Accuracy : 74.46%
+
+Macro F1 Score : 0.6447
+
+Dropout Recall : 0.7641
+",2026-06-26 11:12:42.064264
